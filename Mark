@@ -1,0 +1,5 @@
+Marks=int(input("Enter your marks: "))
+if Marks>=35:
+    print("Congratulations! You have passed.")
+else:
+    print("Sorry, you have failed.")

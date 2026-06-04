@@ -1,0 +1,6 @@
+cpu=int(input("Enter the CPU usage percentage: "))
+if cpu > 80:
+    print("Warning: CPU usage is high!")
+else:
+    print("CPU usage is within normal limits.") 
+    

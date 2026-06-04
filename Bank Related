@@ -1,0 +1,6 @@
+balance=10000
+withdraw=int(input("Enter the amount: "))       
+if withdraw<=balance:
+    print("Transaction Successful.")    
+else:
+    print("Insufficient balance.")

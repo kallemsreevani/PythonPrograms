@@ -1,0 +1,7 @@
+stock=25
+orderstock=int(input("How many items do you want to order? "))
+if orderstock <= stock:
+    stock-=orderstock
+    print("Your order has been placed. Remaining stock: ", stock)
+else:
+    print("Sorry, we do not have enough stock to fulfill your order.")

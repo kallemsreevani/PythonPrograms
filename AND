@@ -1,0 +1,6 @@
+Username=input("enter your username:") 
+password=input("enter your password:") 
+if Username=="admin" and password=="admin1234":
+    print("Login successful!")
+else:
+    print("Invalid username or password. Please try again.")

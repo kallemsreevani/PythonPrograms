@@ -1,0 +1,6 @@
+Employerexp=int(input("Enter your experience in years: "))
+rating=float(input("Enter your performance rating (out of 5): "))  
+if Employerexp>=5 and rating>=4.5:
+    print("You are eligible for a promotion.")  
+else:
+    print("You are not eligible for a promotion yet.")
